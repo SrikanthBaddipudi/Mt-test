@@ -1,0 +1,9 @@
+Flask>=2.0
+Flask-SQLAlchemy>=2.5
+PyQt5>=5.15
+requests>=2.25 # For making HTTP requests from the UI to the backend
+python-dotenv>=0.19 # For managing environment variables like FLASK_APP, FLASK_ENV
+
+# For testing (usually not in main requirements but useful for dev setup)
+# coverage # For test coverage reports - install separately if needed
+# You might also list specific versions if compatibility issues arise.

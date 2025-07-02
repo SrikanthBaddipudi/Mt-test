@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env # if it contains sensitive information, otherwise use .flaskenv for Flask specific vars
+
+# Instance folder for SQLite database (if you don't want to commit the dev database)
+instance/budget.db
+# Keep the folder for Flask to create it, but ignore its contents if they are auto-generated or sensitive.
+# If you want to commit an empty instance folder with a .keep file:
+# instance/*
+# !instance/.keep
+
+# Test instance folder for SQLite test database
+instance_test/test_budget.db
+# instance_test/*
+# !instance_test/.keep
+
+
+# IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+.coverage
+coverage.xml
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+*.egg
