@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated Check Comparison Utility</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Automated Check Comparison Utility</h1>
+            <p>Compare Checks from PDFs and Data Files</p>
+        </header>
+        <main>
+            <div class="card-container">
+                <section class="card select-files">
+                    <h2>Select Files</h2>
+                    <div class="form-group">
+                        <label for="pdf-filter">PDF File</label>
+                        <input type="text" id="pdf-filter" placeholder="Select PDF or filter by name...">
+                    </div>
+                    <div class="form-group">
+                        <select id="pdf-select">
+                            <option selected disabled>Select PDF File</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select id="data-select">
+                            <option selected disabled>Select Data File</option>
+                        </select>
+                    </div>
+                    <div class="file-info">
+                        <div class="file-icon pdf-icon">PDF</div>
+                        <div class="file-details">
+                            <p>File Name: Q4_Invoice_Report.pdf</p>
+                            <p>Size: 1.2MB</p>
+                        </div>
+                        <div class="file-actions">
+                            <button class="icon-button">📄</button>
+                        </div>
+                    </div>
+                    <div class="file-info">
+                        <div class="file-icon data-icon">XLS</div>
+                        <div class="file-details">
+                            <p>File Name: Transaction_Data_2023.xxx</p>
+                            <p>Size: 850NB</p>
+                        </div>
+                        <div class="file-actions">
+                            <button class="icon-button">📄</button>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="arrow-separator">&rarr;</div>
+
+                <section class="card comparison-results">
+                    <h2>Comparison Results</h2>
+                    <p>Results will appear here after comparison</p>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search">
+                    </div>
+                    <ul class="results-list">
+                        <li>📄 Sumietty</li>
+                        <li>📄 Hupta PDF t File...</li>
+                        <li>📄 Select ritest File</li>
+                        <li>📄 Select yommer name</li>
+                        <li>📄 Mast incues</li>
+                        <li>📄 Addiing or fiter name</li>
+                        <li>📄 Ourfabues s la a romtarion</li>
+                    </ul>
+                </section>
+            </div>
+            <footer>
+                <button class="compare-button">Compare Files</button>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
